@@ -43,3 +43,13 @@
 - `extrair.py` passou a remover rodapés, bloco de autenticidade e assinaturas (que traziam nomes de servidores).
 - O ID por hash de texto deixa linhas antigas quando o texto muda; `indexar.py` agora apaga as linhas do arquivo antes de regravar.
 - Limite: listas podem ser cortadas entre trechos; a rever o tamanho dos trechos e o k.
+- Resultado após a limpeza: 26 trechos; rodapés sumiram da busca; pergunta sobre a proposta retorna o trecho do Assunto em 1º.
+- Limites vistos: lista de referências cortada entre trechos (2.1 ficou de fora) e "valor total" exige somar valores de trechos diferentes. Tratar na geração (Etapa 6) e na avaliação com perguntas de resposta conhecida.
+
+## Etapa 6: geração
+
+- `src/llm.py` escolhe o provedor pelo `.env` (Claude ou Ollama), então trocar de modelo não mexe no código.
+- `src/responder.py` monta o prompt com os 6 trechos mais próximos e regras: só usar os trechos, citar [arquivo, p. N], recusar quando não achar.
+- qwen3:4b é um modelo que raciocina; travou em CPU e vazou `</think>`. Troquei por qwen3:4b-instruct. Mantive `limpar_raciocinio` como segurança.
+- k=6 resolveu a lista de referências cortada (2.1 entrou).
+- Recusa funcionou (Copa de 2022). Limite: o 4B resumiu a "proposta" com um só valor e somou um total que pode estar incompleto. Comparar com Claude e tratar na avaliação.
