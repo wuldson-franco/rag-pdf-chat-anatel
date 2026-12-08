@@ -35,3 +35,11 @@
 - ID de cada trecho é um hash de arquivo + página + texto, para reindexar sem duplicar.
 - Conexão por `DATABASE_URL` no `.env` (fora do Git); `.env.example` documenta o formato.
 - Resultado: 31 trechos do Informe nº 80/2026 gravados.
+
+## Etapa 5: busca por similaridade
+
+- `src/buscar.py` devolve os k=4 trechos mais próximos (distância cosseno) com arquivo, página e processo.
+- Primeiro teste mostrou rodapés e assinaturas poluindo a busca (o texto "Informe 80/2026" se repete em toda página).
+- `extrair.py` passou a remover rodapés, bloco de autenticidade e assinaturas (que traziam nomes de servidores).
+- O ID por hash de texto deixa linhas antigas quando o texto muda; `indexar.py` agora apaga as linhas do arquivo antes de regravar.
+- Limite: listas podem ser cortadas entre trechos; a rever o tamanho dos trechos e o k.
