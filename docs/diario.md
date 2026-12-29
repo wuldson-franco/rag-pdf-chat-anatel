@@ -66,3 +66,9 @@
 - Diagnóstico: no #1 a evidência está na posição 1 e o modelo ainda recusa (limite do modelo de 4B). No #11 a evidência está na posição 5, no fim do contexto, e o modelo recusa; candidato a reranker.
 - #1 acerta com k=1 e k=3 e erra com k=6: o ruído do contexto atrapalha o Qwen 4B mesmo com a evidência em 1º lugar. Isso indica retrieval mais seletivo (reranker) em vez de mandar mais trechos.
 - Decisão: não adicionar reranker agora (RAM/CPU limitadas para mais um modelo). Fica como melhoria futura. Estado atual com qwen3:4b-instruct, k=6: busca 16/20, resposta 18/24 aproximado. Limites conhecidos: listas cortadas entre trechos (#7), conclusão e IGP-DI fora do top 6 (#14, #19), recusas indevidas do modelo de 4B (#1, #11).
+
+## Etapa 8: interface Streamlit
+
+- `src/app.py`: chat sobre `responder()`, com slider de k, provedor/modelo lidos do `.env` e os trechos usados num bloco recolhível (arquivo, página, distância, texto).
+- `$` escapado: o Streamlit lê `$...$` como fórmula e quebrava os valores em R$.
+- Limite: cada pergunta é independente, sem memória da conversa.
