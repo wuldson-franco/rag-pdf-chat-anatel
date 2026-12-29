@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "tipo": "fato",
+    "pergunta": "Qual é o número do processo do Informe nº 80/2026?",
+    "esperado": "53528.004135/2022-85",
+    "resposta": "O número do processo do Informe nº 80/2026 é 53528.004135/2022-85 [doc_15253957.pdf, p. 1].",
+    "busca_ok": true,
+    "resposta_ok": true,
+    "segundos": 60.7
+  }
+]
