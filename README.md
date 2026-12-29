@@ -147,9 +147,9 @@ O passo a passo, com os problemas encontrados e o motivo de cada escolha, está 
 - **Avaliação antes de ajustar:** escolher `k` e tamanho dos trechos pelos números, não pela impressão de uma pergunta.
 - **Reranker adiado:** ajudaria a busca, mas exige mais um modelo em memória. Fica como melhoria futura.
 
-## Próximos passos
+## Melhorias futuras (fora do escopo da v1.0)
 
-- [ ] Indexar a base completa (104 PDFs) e repetir a avaliação
+- [ ] Indexar mais documentos e tratar a ambiguidade entre eles (filtro por arquivo ou processo)
 - [ ] Chunking que preserve listas e tabelas
 - [ ] Busca híbrida (vetor + palavras-chave) e reranker
 - [ ] Memória de conversa na interface

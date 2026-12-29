@@ -72,3 +72,10 @@
 - `src/app.py`: chat sobre `responder()`, com slider de k, provedor/modelo lidos do `.env` e os trechos usados num bloco recolhível (arquivo, página, distância, texto).
 - `$` escapado: o Streamlit lê `$...$` como fórmula e quebrava os valores em R$.
 - Limite: cada pergunta é independente, sem memória da conversa.
+
+## Encerramento do Projeto 1
+
+- Pipeline completo: extração, trechos, embeddings BGE-M3, pgvector, busca, geração com citação, interface Streamlit e avaliação com 24 perguntas.
+- Estado medido (Qwen3-4B-Instruct, k=6): busca 16/20, resposta 17/24 (18/24 com o critério do #10 corrigido), recusas 4/4.
+- Fora do escopo por ora: reranker (memória), indexação dos 104 PDFs, memória de conversa.
+- Aprendizados: limpar o texto antes de indexar pesa mais que ajustar parâmetros; avaliar com números evita ajustar no olho; modelo de 4B recusa demais com muito contexto.
