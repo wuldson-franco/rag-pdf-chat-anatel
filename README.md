@@ -4,14 +4,14 @@ Sistema de perguntas e respostas sobre PDFs de **Procedimentos para Apuração d
 
 Roda **100% local e open source**: banco vetorial em Postgres, embeddings BGE-M3 e LLM Qwen via Ollama. O provedor do LLM é configurável (Ollama ou Claude) por variável de ambiente.
 
+## Como funciona
+
+![Arquitetura do pipeline](docs/arquitetura.gif)
+
 ![Tela do aplicativo](docs/streamilt1.png)
 ![Tela da conversa](docs/streamilt2.png)
 ![Tela da conversa2](docs/streamilt2.2.png)
 ![Tela da conversa errada](docs/streamilt3.png)
-
-## Como funciona
-
-![Arquitetura do pipeline](docs/arquitetura.gif)
 
 Versão interativa: **[wuldson-franco.github.io/rag-pdf-chat-anatel](https://wuldson-franco.github.io/rag-pdf-chat-anatel/)**
 
