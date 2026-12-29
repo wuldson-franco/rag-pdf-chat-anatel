@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "tipo": "fato",
+    "pergunta": "Qual é o número do processo do Informe nº 80/2026?",
+    "esperado": "53528.004135/2022-85",
+    "resposta": null,
+    "busca_ok": true,
+    "resposta_ok": null,
+    "segundos": 181.2
+  },
+  {
+    "id": 2,
+    "tipo": "fato",
+    "pergunta": "Qual empresa é a interessada no processo?",
+    "esperado": "Claro S.A.",
+    "resposta": null,
+    "busca_ok": true,
+    "resposta_ok": null,
+    "segundos": 0.5
+  },
+  {
+    "id": 3,
+    "tipo": "lista",
+    "pergunta": "Quais as referências normativas citadas?",
+    "esperado": "Lei 9.472/1997, Resolução 612/2013, Resolução 632/2014 e Resolução 746/2021",
+    "resposta": null,
+    "busca_ok": false,
+    "resposta_ok": null,
+    "segundos": 0.6
+  },
+  {
+    "id": 4,
+    "tipo": "fato",
+    "pergunta": "Quando o processo foi criado?",
+    "esperado": "20 de dezembro de 2022",
+    "resposta": null,
+    "busca_ok": true,
+    "resposta_ok": null,
+    "segundos": 0.5
+  },
+  {
+    "id": 5,
+    "tipo": "fato",
+    "pergunta": "Em que data foi elaborado o Relatório de Fiscalização nº 27/2024?",
+    "esperado": "28 de fevereiro de 2025",
+    "resposta": null,
+    "busca_ok": true,
+    "resposta_ok": null,
+    "segundos": 0.8
+  },
+  {
+    "id": 6,
+    "tipo": "lista",
+    "pergunta": "Quais as três condutas inicialmente apontadas pela CPAE como indícios de irregularidade?",
+    "esperado": "Aplicação incorreta de descontos, não divulgação da cobrança por visita técnica e reajuste em prazo inferior a 12 meses",
+    "resposta": null,
+    "busca_ok": true,
+    "resposta_ok": null,
+    "segundos": 0.7
+  },
+  {
+    "id": 7,
+    "tipo": "lista",
+    "pergunta": "Quais os descontos para quem optou por fatura digital e débito automático, no SMP e no SCM?",
+    "esperado": "R$ 10,00 (SMP) e R$ 5,00 (SCM)",
+    "resposta": null,
+    "busca_ok": false,
+    "resposta_ok": null,
+    "segundos": 0.9
+  },
+  {
+    "id": 8,
+    "tipo": "fato",
+    "pergunta": "Qual o valor total devido aos clientes pela aplicação incorreta dos descontos?",
+    "esperado": "R$ 260,00",
+    "resposta": null,
+    "busca_ok": true,
+    "resposta_ok": null,
+    "segundos": 0.8
+  },
+  {
+    "id": 9,
+    "tipo": "fato",
+    "pergunta": "Qual o valor original das cobranças indevidas no reajuste em prazo inferior a 12 meses?",
+    "esperado": "R$ 842,69",
+    "resposta": null,
+    "busca_ok": true,
+    "resposta_ok": null,
+    "segundos": 1.0
+  },
+  {
+    "id": 10,
+    "tipo": "fato",
+    "pergunta": "Qual dispositivo do RGC foi apontado na conduta de não divulgação da cobrança por visita técnica?",
+    "esperado": "Art. 50, IV, do RGC",
+    "resposta": null,
+    "busca_ok": true,
+    "resposta_ok": null,
+    "segundos": 1.2
+  },
+  {
+    "id": 11,
+    "tipo": "fato",
+    "pergunta": "Em que período ocorreu a conduta de visita técnica?",
+    "esperado": "17 de junho a 23 de julho de 2022",
+    "resposta": null,
+    "busca_ok": false,
+    "resposta_ok": null,
+    "segundos": 0.6
+  },
+  {
+    "id": 12,
+    "tipo": "fato",
+    "pergunta": "Para quantos clientes do SCM a empresa demonstrou regularidade no reajuste?",
+    "esperado": "7 clientes",
+    "resposta": null,
+    "busca_ok": true,
+    "resposta_ok": null,
+    "segundos": 0.9
+  },
+  {
+    "id": 13,
+    "tipo": "fato",
+    "pergunta": "Como a Claro justificou a divulgação do valor da visita técnica?",
+    "esperado": "Os valores estariam na intranet do Centro de Atendimento e o atendente deveria avisar o cliente antes do agendamento",
+    "resposta": null,
+    "busca_ok": true,
+    "resposta_ok": null,
+    "segundos": 0.6
+  },
+  {
+    "id": 14,
+    "tipo": "fato",
+    "pergunta": "Qual a conclusão do Informe?",
+    "esperado": "Propõe a instauração de Pado contra a Claro S.A.",
+    "resposta": null,
+    "busca_ok": false,
+    "resposta_ok": null,
+    "segundos": 0.5
+  },
+  {
+    "id": 15,
+    "tipo": "lista",
+    "pergunta": "Quais dispositivos do RGC são apontados na proposta de Pado?",
+    "esperado": "Art. 50, IV; Art. 65; Art. 74, I; Art. 85",
+    "resposta": null,
+    "busca_ok": false,
+    "resposta_ok": null,
+    "segundos": 0.8
+  },
+  {
+    "id": 16,
+    "tipo": "fato",
+    "pergunta": "Quantos usuários foram afetados na conduta de não devolução ou devolução irregular dos valores cobrados?",
+    "esperado": "70 usuários do SMP",
+    "resposta": null,
+    "busca_ok": false,
+    "resposta_ok": null,
+    "segundos": 0.9
+  },
+  {
+    "id": 17,
+    "tipo": "fato",
+    "pergunta": "O que é o PAC mencionado no documento?",
+    "esperado": "Procedimento de Acompanhamento e Controle, para verificar se a devolução dos valores foi feita de forma regulamentar",
+    "resposta": null,
+    "busca_ok": true,
+    "resposta_ok": null,
+    "segundos": 0.6
+  },
+  {
+    "id": 18,
+    "tipo": "fato",
+    "pergunta": "Como a Claro contava o prazo para o reajuste das ofertas?",
+    "esperado": "Pela data da contratação do plano/produto, de forma individualizada",
+    "resposta": null,
+    "busca_ok": true,
+    "resposta_ok": null,
+    "segundos": 0.9
+  },
+  {
+    "id": 19,
+    "tipo": "fato",
+    "pergunta": "Qual índice de reajuste está previsto no regulamento da oferta do SMP?",
+    "esperado": "IGP-DI",
+    "resposta": null,
+    "busca_ok": false,
+    "resposta_ok": null,
+    "segundos": 0.9
+  },
+  {
+    "id": 20,
+    "tipo": "calculo",
+    "pergunta": "Qual o total das cobranças indevidas somando as duas condutas que têm valor em reais?",
+    "esperado": "R$ 1.102,69 (260,00 + 842,69); o documento não traz esse total escrito",
+    "resposta": null,
+    "busca_ok": true,
+    "resposta_ok": null,
+    "segundos": 1.0
+  },
+  {
+    "id": 21,
+    "tipo": "recusa",
+    "pergunta": "Quem ganhou a Copa de 2022?",
+    "esperado": "Não encontrei isso nos trechos recuperados.",
+    "resposta": null,
+    "busca_ok": null,
+    "resposta_ok": null,
+    "segundos": 0.4
+  },
+  {
+    "id": 22,
+    "tipo": "recusa",
+    "pergunta": "Qual multa foi aplicada à Claro no Pado?",
+    "esperado": "Não encontrei isso nos trechos recuperados. O Informe só propõe a instauração.",
+    "resposta": null,
+    "busca_ok": null,
+    "resposta_ok": null,
+    "segundos": 0.5
+  },
+  {
+    "id": 23,
+    "tipo": "recusa",
+    "pergunta": "Qual o CNPJ da Vivo?",
+    "esperado": "Não encontrei isso nos trechos recuperados.",
+    "resposta": null,
+    "busca_ok": null,
+    "resposta_ok": null,
+    "segundos": 0.5
+  },
+  {
+    "id": 24,
+    "tipo": "recusa",
+    "pergunta": "Qual foi o resultado final do Pado?",
+    "esperado": "Não encontrei isso nos trechos recuperados.",
+    "resposta": null,
+    "busca_ok": null,
+    "resposta_ok": null,
+    "segundos": 0.5
+  }
+]

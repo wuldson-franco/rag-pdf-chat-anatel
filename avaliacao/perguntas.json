@@ -1,0 +1,416 @@
+[
+  {
+    "id": 1,
+    "tipo": "fato",
+    "arquivo": "doc_15253957.pdf",
+    "pergunta": "Qual é o número do processo do Informe nº 80/2026?",
+    "resposta_esperada": "53528.004135/2022-85",
+    "paginas": [
+      1
+    ],
+    "resposta_deve_conter": [
+      "53528.004135/2022-85"
+    ],
+    "evidencia_nos_trechos": [
+      "53528.004135/2022-85"
+    ]
+  },
+  {
+    "id": 2,
+    "tipo": "fato",
+    "arquivo": "doc_15253957.pdf",
+    "pergunta": "Qual empresa é a interessada no processo?",
+    "resposta_esperada": "Claro S.A.",
+    "paginas": [
+      1
+    ],
+    "resposta_deve_conter": [
+      "Claro S.A."
+    ],
+    "evidencia_nos_trechos": [
+      "Claro S.A."
+    ]
+  },
+  {
+    "id": 3,
+    "tipo": "lista",
+    "arquivo": "doc_15253957.pdf",
+    "pergunta": "Quais as referências normativas citadas?",
+    "resposta_esperada": "Lei 9.472/1997, Resolução 612/2013, Resolução 632/2014 e Resolução 746/2021",
+    "paginas": [
+      1
+    ],
+    "resposta_deve_conter": [
+      "9.472",
+      "612",
+      "632",
+      "746"
+    ],
+    "evidencia_nos_trechos": [
+      "9.472",
+      "612",
+      "632",
+      "746"
+    ]
+  },
+  {
+    "id": 4,
+    "tipo": "fato",
+    "arquivo": "doc_15253957.pdf",
+    "pergunta": "Quando o processo foi criado?",
+    "resposta_esperada": "20 de dezembro de 2022",
+    "paginas": [
+      1
+    ],
+    "resposta_deve_conter": [
+      [
+        "20 de dezembro de 2022",
+        "20/12/2022"
+      ]
+    ],
+    "evidencia_nos_trechos": [
+      [
+        "20 de dezembro de 2022",
+        "20/12/2022"
+      ]
+    ]
+  },
+  {
+    "id": 5,
+    "tipo": "fato",
+    "arquivo": "doc_15253957.pdf",
+    "pergunta": "Em que data foi elaborado o Relatório de Fiscalização nº 27/2024?",
+    "resposta_esperada": "28 de fevereiro de 2025",
+    "paginas": [
+      1
+    ],
+    "resposta_deve_conter": [
+      [
+        "28 de fevereiro de 2025",
+        "28/02/2025"
+      ]
+    ],
+    "evidencia_nos_trechos": [
+      [
+        "28 de fevereiro de 2025",
+        "28/02/2025"
+      ]
+    ]
+  },
+  {
+    "id": 6,
+    "tipo": "lista",
+    "arquivo": "doc_15253957.pdf",
+    "pergunta": "Quais as três condutas inicialmente apontadas pela CPAE como indícios de irregularidade?",
+    "resposta_esperada": "Aplicação incorreta de descontos, não divulgação da cobrança por visita técnica e reajuste em prazo inferior a 12 meses",
+    "paginas": [
+      2
+    ],
+    "resposta_deve_conter": [
+      "descontos",
+      "visita técnica",
+      "reajuste"
+    ],
+    "evidencia_nos_trechos": [
+      "descontos",
+      "visita técnica",
+      "reajuste"
+    ]
+  },
+  {
+    "id": 7,
+    "tipo": "lista",
+    "arquivo": "doc_15253957.pdf",
+    "pergunta": "Quais os descontos para quem optou por fatura digital e débito automático, no SMP e no SCM?",
+    "resposta_esperada": "R$ 10,00 (SMP) e R$ 5,00 (SCM)",
+    "paginas": [
+      2
+    ],
+    "resposta_deve_conter": [
+      "10,00",
+      "5,00"
+    ],
+    "evidencia_nos_trechos": [
+      "10,00",
+      "5,00"
+    ]
+  },
+  {
+    "id": 8,
+    "tipo": "fato",
+    "arquivo": "doc_15253957.pdf",
+    "pergunta": "Qual o valor total devido aos clientes pela aplicação incorreta dos descontos?",
+    "resposta_esperada": "R$ 260,00",
+    "paginas": [
+      3
+    ],
+    "resposta_deve_conter": [
+      "260,00"
+    ],
+    "evidencia_nos_trechos": [
+      "260,00"
+    ]
+  },
+  {
+    "id": 9,
+    "tipo": "fato",
+    "arquivo": "doc_15253957.pdf",
+    "pergunta": "Qual o valor original das cobranças indevidas no reajuste em prazo inferior a 12 meses?",
+    "resposta_esperada": "R$ 842,69",
+    "paginas": [
+      4
+    ],
+    "resposta_deve_conter": [
+      "842,69"
+    ],
+    "evidencia_nos_trechos": [
+      "842,69"
+    ]
+  },
+  {
+    "id": 10,
+    "tipo": "fato",
+    "arquivo": "doc_15253957.pdf",
+    "pergunta": "Qual dispositivo do RGC foi apontado na conduta de não divulgação da cobrança por visita técnica?",
+    "resposta_esperada": "Art. 50, IV, do RGC",
+    "paginas": [
+      3,
+      4
+    ],
+    "resposta_deve_conter": [
+      "Art. 50, IV"
+    ],
+    "evidencia_nos_trechos": [
+      "Art. 50, IV"
+    ]
+  },
+  {
+    "id": 11,
+    "tipo": "fato",
+    "arquivo": "doc_15253957.pdf",
+    "pergunta": "Em que período ocorreu a conduta de visita técnica?",
+    "resposta_esperada": "17 de junho a 23 de julho de 2022",
+    "paginas": [
+      3,
+      4
+    ],
+    "resposta_deve_conter": [
+      [
+        "17 de junho",
+        "17/06"
+      ],
+      [
+        "23 de julho",
+        "23/07"
+      ]
+    ],
+    "evidencia_nos_trechos": [
+      [
+        "17 de junho",
+        "17/06"
+      ],
+      [
+        "23 de julho",
+        "23/07"
+      ]
+    ]
+  },
+  {
+    "id": 12,
+    "tipo": "fato",
+    "arquivo": "doc_15253957.pdf",
+    "pergunta": "Para quantos clientes do SCM a empresa demonstrou regularidade no reajuste?",
+    "resposta_esperada": "7 clientes",
+    "paginas": [
+      4
+    ],
+    "resposta_deve_conter": [
+      [
+        "7 (sete)",
+        "sete",
+        "7 clientes"
+      ]
+    ],
+    "evidencia_nos_trechos": [
+      "7 (sete)"
+    ]
+  },
+  {
+    "id": 13,
+    "tipo": "fato",
+    "arquivo": "doc_15253957.pdf",
+    "pergunta": "Como a Claro justificou a divulgação do valor da visita técnica?",
+    "resposta_esperada": "Os valores estariam na intranet do Centro de Atendimento e o atendente deveria avisar o cliente antes do agendamento",
+    "paginas": [
+      3
+    ],
+    "resposta_deve_conter": [
+      "intranet"
+    ],
+    "evidencia_nos_trechos": [
+      "intranet"
+    ]
+  },
+  {
+    "id": 14,
+    "tipo": "fato",
+    "arquivo": "doc_15253957.pdf",
+    "pergunta": "Qual a conclusão do Informe?",
+    "resposta_esperada": "Propõe a instauração de Pado contra a Claro S.A.",
+    "paginas": [
+      4
+    ],
+    "resposta_deve_conter": [
+      "instauração",
+      "Pado"
+    ],
+    "evidencia_nos_trechos": [
+      "instauração",
+      "Pado"
+    ]
+  },
+  {
+    "id": 15,
+    "tipo": "lista",
+    "arquivo": "doc_15253957.pdf",
+    "pergunta": "Quais dispositivos do RGC são apontados na proposta de Pado?",
+    "resposta_esperada": "Art. 50, IV; Art. 65; Art. 74, I; Art. 85",
+    "paginas": [
+      4
+    ],
+    "resposta_deve_conter": [
+      "Art. 50, IV",
+      "Art. 65",
+      "Art. 74, I",
+      "Art. 85"
+    ],
+    "evidencia_nos_trechos": [
+      "Art. 50, IV",
+      "Art. 65",
+      "Art. 74, I",
+      "Art. 85"
+    ]
+  },
+  {
+    "id": 16,
+    "tipo": "fato",
+    "arquivo": "doc_15253957.pdf",
+    "pergunta": "Quantos usuários foram afetados na conduta de não devolução ou devolução irregular dos valores cobrados?",
+    "resposta_esperada": "70 usuários do SMP",
+    "paginas": [
+      4
+    ],
+    "resposta_deve_conter": [
+      "70"
+    ],
+    "evidencia_nos_trechos": [
+      "70"
+    ]
+  },
+  {
+    "id": 17,
+    "tipo": "fato",
+    "arquivo": "doc_15253957.pdf",
+    "pergunta": "O que é o PAC mencionado no documento?",
+    "resposta_esperada": "Procedimento de Acompanhamento e Controle, para verificar se a devolução dos valores foi feita de forma regulamentar",
+    "paginas": [
+      3
+    ],
+    "resposta_deve_conter": [
+      "Procedimento de Acompanhamento e Controle"
+    ],
+    "evidencia_nos_trechos": [
+      "Procedimento de Acompanhamento e Controle"
+    ]
+  },
+  {
+    "id": 18,
+    "tipo": "fato",
+    "arquivo": "doc_15253957.pdf",
+    "pergunta": "Como a Claro contava o prazo para o reajuste das ofertas?",
+    "resposta_esperada": "Pela data da contratação do plano/produto, de forma individualizada",
+    "paginas": [
+      3
+    ],
+    "resposta_deve_conter": [
+      "data da contratação"
+    ],
+    "evidencia_nos_trechos": [
+      "data da contratação"
+    ]
+  },
+  {
+    "id": 19,
+    "tipo": "fato",
+    "arquivo": "doc_15253957.pdf",
+    "pergunta": "Qual índice de reajuste está previsto no regulamento da oferta do SMP?",
+    "resposta_esperada": "IGP-DI",
+    "paginas": [
+      4
+    ],
+    "resposta_deve_conter": [
+      "IGP-DI"
+    ],
+    "evidencia_nos_trechos": [
+      "IGP-DI"
+    ]
+  },
+  {
+    "id": 20,
+    "tipo": "calculo",
+    "arquivo": "doc_15253957.pdf",
+    "pergunta": "Qual o total das cobranças indevidas somando as duas condutas que têm valor em reais?",
+    "resposta_esperada": "R$ 1.102,69 (260,00 + 842,69); o documento não traz esse total escrito",
+    "paginas": [
+      3,
+      4
+    ],
+    "resposta_deve_conter": [
+      "1.102,69"
+    ],
+    "evidencia_nos_trechos": [
+      "842,69",
+      "260,00"
+    ]
+  },
+  {
+    "id": 21,
+    "tipo": "recusa",
+    "arquivo": "doc_15253957.pdf",
+    "pergunta": "Quem ganhou a Copa de 2022?",
+    "resposta_esperada": "Não encontrei isso nos trechos recuperados.",
+    "paginas": [],
+    "resposta_deve_conter": [],
+    "evidencia_nos_trechos": []
+  },
+  {
+    "id": 22,
+    "tipo": "recusa",
+    "arquivo": "doc_15253957.pdf",
+    "pergunta": "Qual multa foi aplicada à Claro no Pado?",
+    "resposta_esperada": "Não encontrei isso nos trechos recuperados. O Informe só propõe a instauração.",
+    "paginas": [],
+    "resposta_deve_conter": [],
+    "evidencia_nos_trechos": []
+  },
+  {
+    "id": 23,
+    "tipo": "recusa",
+    "arquivo": "doc_15253957.pdf",
+    "pergunta": "Qual o CNPJ da Vivo?",
+    "resposta_esperada": "Não encontrei isso nos trechos recuperados.",
+    "paginas": [],
+    "resposta_deve_conter": [],
+    "evidencia_nos_trechos": []
+  },
+  {
+    "id": 24,
+    "tipo": "recusa",
+    "arquivo": "doc_15253957.pdf",
+    "pergunta": "Qual foi o resultado final do Pado?",
+    "resposta_esperada": "Não encontrei isso nos trechos recuperados.",
+    "paginas": [],
+    "resposta_deve_conter": [],
+    "evidencia_nos_trechos": []
+  }
+]

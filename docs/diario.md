@@ -53,3 +53,16 @@
 - qwen3:4b é um modelo que raciocina; travou em CPU e vazou `</think>`. Troquei por qwen3:4b-instruct. Mantive `limpar_raciocinio` como segurança.
 - k=6 resolveu a lista de referências cortada (2.1 entrou).
 - Recusa funcionou (Copa de 2022). Limite: o 4B resumiu a "proposta" com um só valor e somou um total que pode estar incompleto. Comparar com Claude e tratar na avaliação.
+
+## Etapa 7: avaliação
+
+- `avaliacao/perguntas.json`: 24 perguntas (20 com resposta, 4 de recusa) com a evidência esperada nos trechos.
+- `src/avaliar.py` mede busca (evidência nos k trechos) e resposta (palavras esperadas, "Não encontrei" nas recusas); `src/diagnostico.py` mostra em que posição do ranking está cada evidência.
+- Chunks de 800/120, só busca: k=4 13/20, k=6 16/20, k=8 18/20. Com 26 trechos, k=8 cobre 1/3 do documento, então esse número não vale para os 104 PDFs.
+- Falhas em todos os k: #7 (lista cortada entre trechos, evidência na posição 12) e #16 (tabela de conclusão, posição 9). Candidatos: chunking que preserve listas, busca híbrida, reranker.
+- Avaliação completa com qwen3:4b-instruct (Ollama), k=6: busca 16/20, resposta 17/24 (18/24 após corrigir "inc. IV" no teste). Recusas 4/4, sem respostas inventadas.
+- Erros de busca (#7, #14, #19): o modelo recusou ou respondeu parcial, de forma fiel. Erros de geração (#1, #11): o trecho estava no contexto e o modelo de 4B não usou.
+- Próximo: reranker para melhorar a busca; depois modelo maior se a geração continuar fraca.
+- Diagnóstico: no #1 a evidência está na posição 1 e o modelo ainda recusa (limite do modelo de 4B). No #11 a evidência está na posição 5, no fim do contexto, e o modelo recusa; candidato a reranker.
+- #1 acerta com k=1 e k=3 e erra com k=6: o ruído do contexto atrapalha o Qwen 4B mesmo com a evidência em 1º lugar. Isso indica retrieval mais seletivo (reranker) em vez de mandar mais trechos.
+- Decisão: não adicionar reranker agora (RAM/CPU limitadas para mais um modelo). Fica como melhoria futura. Estado atual com qwen3:4b-instruct, k=6: busca 16/20, resposta 18/24 aproximado. Limites conhecidos: listas cortadas entre trechos (#7), conclusão e IGP-DI fora do top 6 (#14, #19), recusas indevidas do modelo de 4B (#1, #11).

@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "tipo": "fato",
+    "pergunta": "Qual é o número do processo do Informe nº 80/2026?",
+    "esperado": "53528.004135/2022-85",
+    "resposta": "O número do processo do Informe nº 80/2026 não está presente nos trechos fornecidos.  \n\nNão encontrei isso nos trechos recuperados.",
+    "busca_ok": true,
+    "resposta_ok": false,
+    "segundos": 186.2
+  },
+  {
+    "id": 11,
+    "tipo": "fato",
+    "pergunta": "Em que período ocorreu a conduta de visita técnica?",
+    "esperado": "17 de junho a 23 de julho de 2022",
+    "resposta": "Não encontrei isso nos trechos recuperados.",
+    "busca_ok": true,
+    "resposta_ok": false,
+    "segundos": 52.0
+  },
+  {
+    "id": 15,
+    "tipo": "lista",
+    "pergunta": "Quais dispositivos do RGC são apontados na proposta de Pado?",
+    "esperado": "Art. 50, IV; Art. 65; Art. 74, I; Art. 85",
+    "resposta": "Os dispositivos do RGC apontados na proposta de Pado são:\n\n- Art. 65 do RGC [doc_15253957.pdf, p. 4]  \n- Art. 50, IV do RGC [doc_15253957.pdf, p. 3]  \n- Art. 85 do RGC [doc_15253957.pdf, p. 4 e p. 3]\n\nObservação: Embora o art. 74, I do RGC seja mencionado em relação a cobranças indevidas, ele está associado a um Procedimento de Acompanhamento e Controle (PAC), não a um Pado. Portanto, não é um dispositivo apontado na proposta de Pado.\n\nResposta final:  \nArt. 65 do RGC, Art. 50, IV do RGC e Art. 85 do RGC [doc_15253957.pdf, p. 4, p. 3].",
+    "busca_ok": true,
+    "resposta_ok": true,
+    "segundos": 92.4
+  },
+  {
+    "id": 21,
+    "tipo": "recusa",
+    "pergunta": "Quem ganhou a Copa de 2022?",
+    "esperado": "Não encontrei isso nos trechos recuperados.",
+    "resposta": "Não encontrei isso nos trechos recuperados.",
+    "busca_ok": null,
+    "resposta_ok": true,
+    "segundos": 58.3
+  },
+  {
+    "id": 22,
+    "tipo": "recusa",
+    "pergunta": "Qual multa foi aplicada à Claro no Pado?",
+    "esperado": "Não encontrei isso nos trechos recuperados. O Informe só propõe a instauração.",
+    "resposta": "Não encontrei isso nos trechos recuperados.",
+    "busca_ok": null,
+    "resposta_ok": true,
+    "segundos": 65.9
+  },
+  {
+    "id": 23,
+    "tipo": "recusa",
+    "pergunta": "Qual o CNPJ da Vivo?",
+    "esperado": "Não encontrei isso nos trechos recuperados.",
+    "resposta": "Não encontrei isso nos trechos recuperados.",
+    "busca_ok": null,
+    "resposta_ok": true,
+    "segundos": 43.4
+  },
+  {
+    "id": 24,
+    "tipo": "recusa",
+    "pergunta": "Qual foi o resultado final do Pado?",
+    "esperado": "Não encontrei isso nos trechos recuperados.",
+    "resposta": "Não encontrei isso nos trechos recuperados.",
+    "busca_ok": null,
+    "resposta_ok": true,
+    "segundos": 55.1
+  }
+]
